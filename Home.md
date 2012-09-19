@@ -149,3 +149,7 @@ java -jar h2*.jar
 ## 声明
 
 本项目托管在Github，别问我Git是什么；本项目使用Maven构建，也别问我Maven是什么；如果不懂请Google之。
+
+## 版权
+
+完全开放，欢迎Fork。
