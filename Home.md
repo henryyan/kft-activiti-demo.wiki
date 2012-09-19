@@ -1,4 +1,6 @@
-## 文档说明
+# 文档说明
+
+## Demo配置
 
 ## 1.Maven模式
 
@@ -102,7 +104,7 @@ java -jar h2*.jar
 
 打开浏览器访问：[http://localhost:8080/kft-activiti-demo-no-maven](http://localhost:8080/kft-activiti-demo-no-maven)
 
-* [功能演示](wiki/功能演示)
+# 功能演示
 
 ## 1.部署流程
 
