@@ -68,7 +68,7 @@ mvn antrun:run -Prefresh-db
 
 在Eclipse中创建一个Tomcat Server，启动……
 
-> 目前暂不支持Tomcat7
+> 目前在Eclipse使用Tomcat7运行项目导致找不到webapp目录，可以通过mvn package打包后把kft-activiti-demo.war部署到tomcat7中运行
 
 启动成功之后会在用户主目录创建**kft-activiti-demo.h2.db**文件，这个就是h2的数据库文件。
 
