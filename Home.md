@@ -24,10 +24,16 @@ git clone git://github.com/henryyan/kft-activiti-demo.git
 使用H2轻量级数据库，默认配置：
 <pre>jdbc:h2:file:~/kft-activiti-demo;AUTO_SERVER=TRUE</pre>
 
-初始化请使用下面的命令：
+初始化（重建数据库）请使用下面的命令：
 
 <pre>
 mvn antrun:run -Prefresh-db
+</pre>
+
+**仅**插入用户角色信息请使用下面的命令：
+
+<pre>
+mvn antrun:run -Pinitdatas
 </pre>
 
 ### 1.2.启动系统
