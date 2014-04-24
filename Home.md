@@ -152,7 +152,7 @@ java -jar h2*.jar
 
 ## 在线演示
 
-为了能让大家快速体验，我在亚马逊托管了虚拟机，搭建了DEMO：[http://aws.kafeitu.me:8080/kft-activiti-demo](http://aws.kafeitu.me:8080/kft-activiti-demo)
+为了能让大家快速体验，我在家里的服务器上搭建了DEMO：[http://demo.kafeitu.me/kft-activiti-demo](http://demo.kafeitu.me/kft-activiti-demo)
 
 ## 声明
 
