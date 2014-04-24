@@ -4,6 +4,10 @@
 
 分为两种类型，一个是用Maven管理依赖，另一个no-maven是传统的Web应用方式，即jar放在WEB-INF/lib目录，请根据自己的实际情况参考下面的说明。
 
+## 在线演示
+
+为了能让大家快速体验，我在家里的服务器上搭建了DEMO：[http://demo.kafeitu.me/kft-activiti-demo](http://demo.kafeitu.me/kft-activiti-demo)
+
 ## 1.Maven模式
 
 ### 1.1.准备环境项目
@@ -149,10 +153,6 @@ java -jar h2*.jar
 ## 8.已结束流程
 
 菜单：**考勤模块**->**已结束流程**，显示所有已经结束的流程。
-
-## 在线演示
-
-为了能让大家快速体验，我在家里的服务器上搭建了DEMO：[http://demo.kafeitu.me/kft-activiti-demo](http://demo.kafeitu.me/kft-activiti-demo)
 
 ## 声明
 
